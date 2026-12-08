@@ -1,0 +1,6 @@
+{
+  "name": "Detektif Sains: Lab Maya Biomagnetisme & Kelistrikan",
+  "description": "Media pembelajaran interaktif STEM & Lab Maya IPA Kelas 9 SMP Negeri 10 Jember: Sistem Kemagnetan dalam Tubuh Manusia, Kelistrikan, Induksi Elektromagnetik, Energi Alternatif, dan Prototipe Mobil Surya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
